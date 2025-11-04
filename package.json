@@ -1,0 +1,36 @@
+{
+  "name": "claude-agent-sdk-demo",
+  "version": "2.0.0",
+  "description": "Claude Agent SDK 演示项目 - 智能 PC 助手示例",
+  "main": "pc-assistant-enhanced.js",
+  "type": "module",
+  "scripts": {
+    "start": "node pc-assistant-enhanced.js",
+    "demo": "node pc-assistant-demo.js",
+    "demo-interactive": "node pc-assistant-demo.js --interactive",
+    "test": "node pc-assistant-demo.js",
+    "install-local": "chmod +x setup.sh && ./setup.sh"
+  },
+  "bin": {
+    "claude-agent-demo": "./pc-assistant-enhanced.js",
+    "claude-sdk-demo": "./pc-assistant-demo.js"
+  },
+  "keywords": [
+    "claude-agent-sdk",
+    "claude",
+    "demo",
+    "ai",
+    "cli",
+    "automation",
+    "pc-assistant",
+    "sdk-example"
+  ],
+  "author": "张架构",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

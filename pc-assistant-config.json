@@ -1,0 +1,61 @@
+{
+  "assistant": {
+    "name": "PC 智能助手",
+    "version": "2.0.0",
+    "description": "基于 Claude Agent SDK 的智能 PC 助手"
+  },
+  "features": {
+    "file_operations": {
+      "enabled": true,
+      "tools": ["FileRead", "FileWrite", "FileEdit", "Glob", "Grep"],
+      "description": "完整的文件读写编辑和搜索功能"
+    },
+    "system_commands": {
+      "enabled": true,
+      "tools": ["Bash", "BashOutput", "KillShell"],
+      "description": "执行系统命令和进程管理"
+    },
+    "network_tools": {
+      "enabled": true,
+      "tools": ["WebSearch", "WebFetch"],
+      "description": "网络搜索和网页内容获取"
+    },
+    "task_management": {
+      "enabled": true,
+      "tools": ["TodoWrite", "Agent"],
+      "description": "任务管理和子代理调用"
+    },
+    "advanced_features": {
+      "enabled": true,
+      "tools": ["NotebookEdit", "MCP"],
+      "description": "Jupyter notebook 编辑和 MCP 支持"
+    }
+  },
+  "quick_commands": {
+    "ls": "ls -la",
+    "pwd": "pwd",
+    "whoami": "whoami",
+    "df": "df -h",
+    "free": "free -h",
+    "ps": "ps aux | head -20",
+    "date": "date"
+  },
+  "file_shortcuts": {
+    "read": "读取文件内容",
+    "edit": "编辑文件",
+    "create": "创建新文件",
+    "search": "搜索文件内容",
+    "find": "查找文件"
+  },
+  "ui_settings": {
+    "prompt": "💬 PC助手> ",
+    "welcome_message": true,
+    "confirm_important_operations": true,
+    "show_execution_time": true
+  },
+  "safety": {
+    "confirm_destructive_operations": true,
+    "backup_before_edit": true,
+    "restrict_dangerous_commands": true
+  }
+}
